@@ -1,0 +1,11 @@
+splash|SMART WATCH     |RIMBERIO TECH   
+set_time|SET TIME  00:00 |STP+hr NTF+min  
+set_time_done|SET TIME  09:41 |STP+hr NTF+min  
+set_alarm|SET ALARM 12:08 |STP+hr NTF+min  
+set_alarm_done|SET ALARM 07:30 |STP+hr NTF+min  
+clock|TIME  09:41:18  |ALARM 07:30     
+temp|TEMP   27.3 C   |LM35 x16 avg    
+notify|NOTIFICATION    |Button alert    
+steps|STEPS     6     |hold STEP: clr  
+ringing|ALARM 07:30 RING|RST:off STEP:snz
+snoozed|TIME  07:30:33  |ALM 07:30 SNZ 5m

@@ -1,0 +1,6 @@
+build/
+*.hex
+*.elf
+*.o
+*.d
+tests/host/smart_watch_host_tests
