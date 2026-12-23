@@ -1,5 +1,9 @@
 # Smart Watch prototype — Arduino Uno
 
+![Smart Watch concept illustration](docs/images/cover.jpg)
+
+*Illustration from the original team project — not a screenshot from the simulator.*
+
 A small wearable-style device simulated on an Arduino Uno: a 16×2 LCD clock, a
 LM35 temperature readout, a step counter, button notifications and a real alarm
 with dismiss and snooze.
@@ -321,15 +325,20 @@ Verified:
 - Every screen image in `docs/images/lcd-screens.png` was produced by running
   the firmware logic and capturing the display buffer.
 
-**Not** verified: the project has never run on a physical board, and it has not
-been run inside PICSimLab in this form. The simulator workspace that ships here
-is the one the team used with the original firmware, and loading the new `.hex`
-into it is the first thing to try.
+What was **not** verified here:
+
+- The original team sketch was built and demonstrated in PICSimLab for the course
+  (per the team). This refactored firmware has been verified by compiling for
+  `arduino:avr:uno` and by the host test suite only. It has not been re-run in
+  PICSimLab yet; the workspace that ships here is the one the team used with the
+  original firmware, and loading the new `.hex` into it is the first thing to try.
+- Nothing here has ever run on a physical board.
 
 ## Known limitations
 
-- **Simulator prototype, not a device.** No PCB, no enclosure, no battery, no
-  real hardware run. Timing on a real board will differ.
+- **Simulator prototype, not a device.** The original sketch was demonstrated in
+  PICSimLab; this rewrite has not been re-run there yet. No PCB, no enclosure, no
+  battery, no real hardware run. Timing on a real board will differ.
 - **No RTC.** The clock is `millis()` plus EEPROM restore. After a power cut the
   time is only as fresh as the last save (up to 10 minutes stale), and the
   ceramic resonator on an Uno drifts by minutes per day. A DS3231 over I²C is
