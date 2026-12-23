@@ -14,8 +14,10 @@ only as long as you never pressed two buttons close together; this version
 splits the firmware into modules, removes every blocking `delay()`, debounces
 the buttons, persists state in EEPROM and ships with a host test suite.
 
-Everything here runs on a simulator (PICSimLab). No physical board was ever
-built — see [Known limitations](#known-limitations).
+The original team sketch was built and demonstrated in PICSimLab for the course.
+This refactored firmware is verified by compiling it for `arduino:avr:uno` and by
+the host test suite in `tests/host/`; it has not been re-run in the simulator
+yet. No physical board was ever built — see [Known limitations](#known-limitations).
 
 ![The device screens](docs/images/lcd-screens.png)
 
